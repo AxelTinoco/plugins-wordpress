@@ -3,7 +3,7 @@
  * Plugin Name: DCI Popup Cards
  * Plugin URI:
  * Description: Complemento para añadir popups de pantalla completa a las tarjetas horizontales
- * Version: 1.0.12
+ * Version: 1.0.20
  * Author: Axel Tinoco | Gerundio 💙
  * Author URI:
  * License: GPL2
@@ -291,7 +291,7 @@ function dci_popup_enqueue_scripts()
             content: "";
             position: absolute;
             top: 100%;
-            left: 50%;
+            left: calc(50% - 10%);
             transform: translateX(-50%);
             width: 0;
             height: 0;
